@@ -3,7 +3,6 @@
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
-![License](https://img.shields.io/badge/license-unspecified-lightgrey)
 
 A Flutter task management application for organizing tasks, projects, teams, deadlines, and productivity workflows. The project combines a clean mobile interface with Firebase-backed authentication, real-time data, local persistence, and project-based task organization.
 
@@ -69,8 +68,4 @@ lib/
 
 ## Contributing
 
-Contributions are welcome. Fork the repository, create a feature branch, and open a pull request describing your changes.
-
-## License
-
-This project is available for educational and portfolio purposes.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the branching, commit and pull request workflow.
