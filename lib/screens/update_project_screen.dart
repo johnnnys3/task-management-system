@@ -9,7 +9,6 @@ import 'package:task_management/models/project.dart';
 import 'package:task_management/screens/create_project_screen.dart' show projectStatusColor, projectStatusLabel;
 import 'package:task_management/theme/app_colors.dart';
 import 'package:task_management/theme/app_theme.dart';
-import 'package:task_management/widgets/app_card.dart';
 import 'package:task_management/widgets/entity_form_scaffold.dart';
 import 'package:task_management/widgets/pill_button.dart';
 
