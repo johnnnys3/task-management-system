@@ -9,7 +9,6 @@ import 'package:task_management/models/task.dart';
 import 'package:task_management/theme/app_colors.dart';
 import 'package:task_management/widgets/entity_form_scaffold.dart';
 import 'package:task_management/widgets/pill_button.dart';
-import 'package:task_management/widgets/status_chip.dart';
 
 class UpdateTaskScreen extends StatefulWidget {
   /// Task to be updated
